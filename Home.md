@@ -12,6 +12,7 @@ We are using the Fork-Pull model for collaboration.  To contribute code,
    * You may need to synchronize your laptop repo with open-policy-agent's repo.  See the synchronization instructions given below. 
 
 References
-* Github step-by-step instructions for [forking a repo](https://help.github.com/articles/fork-a-repo/)
+* Github instructions for [forking a repo](https://help.github.com/articles/fork-a-repo/)
+* Github instructions for issuing a [pull request](https://help.github.com/articles/using-pull-requests/)
 * Github instructions for [syncing your laptop repo with open-policy-agent's repo](https://help.github.com/articles/syncing-a-fork/)
 
