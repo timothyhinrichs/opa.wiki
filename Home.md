@@ -1,4 +1,5 @@
-We are using the Fork-Pull model for collaboration.  To contribute code, 
+We are using the Fork-Pull model for collaboration.  To contribute code,
+
 1. Fork the open-policy-agent's opa repo into your own private github repo.  
 2. Modify your github repo
    i. Clone it to your laptop, 
